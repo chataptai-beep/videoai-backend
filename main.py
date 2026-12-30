@@ -726,8 +726,6 @@ async def download_local_file(filename: str):
 if __name__ == "__main__":
     import uvicorn
     
-import utils.transport
-import utils.session
     uvicorn.run(
         "main:app",
         host="0.0.0.0",
